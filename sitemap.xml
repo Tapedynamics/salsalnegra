@@ -1063,4 +1063,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/canary-sancocho-salted-fish"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/sancocho-canario-pescado-salado"/>
   </url>
+  <url>
+    <loc>https://salnegratenerife.com/blog/nochevieja-tenerife-sur-donde-cenar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salnegratenerife.com/blog/nochevieja-tenerife-sur-donde-cenar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/new-years-eve-dinner-south-tenerife"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/nochevieja-tenerife-sur-donde-cenar"/>
+  </url>
+  <url>
+    <loc>https://salnegratenerife.com/en/blog/new-years-eve-dinner-south-tenerife</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salnegratenerife.com/blog/nochevieja-tenerife-sur-donde-cenar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/new-years-eve-dinner-south-tenerife"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/nochevieja-tenerife-sur-donde-cenar"/>
+  </url>
 </urlset>
