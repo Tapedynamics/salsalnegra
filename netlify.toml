@@ -709,6 +709,19 @@
   status = 301
   force = true
 
+# Auto-generated blog redirect (almogrote-gomero-que-es)
+[[redirects]]
+  from = "/blog/almogrote-gomero-que-es.html"
+  to = "/blog/almogrote-gomero-que-es"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/blog/almogrote-gomera-cheese-spread.html"
+  to = "/en/blog/almogrote-gomera-cheese-spread"
+  status = 301
+  force = true
+
 # 404 fallback
 [[redirects]]
   from = "/*"

@@ -1081,4 +1081,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/new-years-eve-dinner-south-tenerife"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/nochevieja-tenerife-sur-donde-cenar"/>
   </url>
+  <url>
+    <loc>https://salnegratenerife.com/blog/almogrote-gomero-que-es</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salnegratenerife.com/blog/almogrote-gomero-que-es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/almogrote-gomera-cheese-spread"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/almogrote-gomero-que-es"/>
+  </url>
+  <url>
+    <loc>https://salnegratenerife.com/en/blog/almogrote-gomera-cheese-spread</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salnegratenerife.com/blog/almogrote-gomero-que-es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/almogrote-gomera-cheese-spread"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/almogrote-gomero-que-es"/>
+  </url>
 </urlset>
