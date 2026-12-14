@@ -68,6 +68,53 @@
     }
     </script>
 
+    <!-- New Year's Eve Menu 2026: Event (remove on 01/01/2027) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "New Year's Eve Menu at Sal Negra",
+        "description": "New Year's Eve dinner with a 5-course menu: welcome glass of cava with a French oyster, trio of starters, tricolour gnocchi, lobster tail and dessert. Water and a glass of cava included, grapes and party favours at midnight.",
+        "startDate": "2026-12-31T20:00:00+00:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "inLanguage": "en",
+        "image": "https://salnegratenerife.com/images/fin-de-ano-2026-en-880.jpg",
+        "url": "https://salnegratenerife.com/en/special-menus#fin-de-ano",
+        "location": {
+            "@type": "Restaurant",
+            "name": "Sal Negra Tenerife",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Avda. La Habana, Centro Comercial San Telmo, Local 13 b",
+                "addressLocality": "Los Cristianos",
+                "addressRegion": "Santa Cruz de Tenerife",
+                "postalCode": "38650",
+                "addressCountry": "ES"
+            }
+        },
+        "organizer": {"@type": "Restaurant", "name": "Sal Negra Tenerife", "url": "https://salnegratenerife.com"},
+        "offers": {
+            "@type": "Offer",
+            "price": "150",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://salnegratenerife.com/en/special-menus#fin-de-ano"
+        }
+    }
+    </script>
+    <style>
+        .sn-fda { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 2.5rem; align-items: start; margin-bottom: 4rem; padding: 2rem; background: #faf7f2; border: 1px solid var(--color-primary); border-radius: 12px; }
+        .sn-fda-img { display: block; width: 100%; height: auto; border-radius: 8px; cursor: zoom-in; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12); }
+        .sn-fda h2 { color: var(--color-primary); margin-bottom: 0.5rem; }
+        .sn-fda-meta { font-weight: 600; color: var(--color-black); margin-bottom: 1rem; }
+        .sn-fda dl { margin: 0 0 1.5rem; }
+        .sn-fda dt { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; color: var(--color-primary); margin-top: 1rem; }
+        .sn-fda dd { margin: 0.25rem 0 0; color: var(--color-black); font-size: 0.95rem; }
+        .sn-fda-note { font-size: 0.95rem; color: var(--color-gray); margin-bottom: 1.5rem; }
+        @media (max-width: 768px) { .sn-fda { grid-template-columns: 1fr; padding: 1.25rem; gap: 1.5rem; } .sn-fda picture { max-width: 440px; margin: 0 auto; } }
+    </style>
+
     <!-- Restaurant Guru Badge -->
     <link href="https://awards.infcdn.net/2024/r_gold.css" rel="stylesheet"/>
 </head>
@@ -98,6 +145,35 @@ height=0 width=0 style=display:none;visibility:hidden></iframe></noscript>
 
     <section class="content-section">
         <div class="container">
+
+            <!-- New Year's Eve Menu 2026 (remove on 01/01/2027; hides itself at midnight) -->
+            <div class="sn-fda" id="fin-de-ano" data-sn-hasta="2027-01-01">
+                <picture>
+                    <source type="image/webp" srcset="../images/fin-de-ano-2026-en-440.webp 440w, ../images/fin-de-ano-2026-en-880.webp 880w" sizes="(max-width: 520px) 90vw, 440px">
+                    <img src="../images/fin-de-ano-2026-en-880.jpg" alt="Sal Negra New Year's Eve Menu poster: 31 December, €150 per person, bookings via WhatsApp on +34 609 05 35 56" width="880" height="1100" decoding="async" class="sn-fda-img menu-lightbox-img">
+                </picture>
+                <div>
+                    <h2>New Year's Eve Menu</h2>
+                    <p class="sn-fda-meta">31 December 2026 · from 8 pm · €150 per person</p>
+                    <dl>
+                        <dt>Aperitif</dt>
+                        <dd>Welcome glass of cava with a French oyster</dd>
+                        <dt>Trio of starters</dt>
+                        <dd>Gratinated scallop with gentle spices and herbs</dd>
+                        <dd>Salmon carpaccio marinated in citrus</dd>
+                        <dd>Fried octopus on asparagus purée with crispy guanciale</dd>
+                        <dt>Main course</dt>
+                        <dd>Tricolour gnocchi on shellfish bisque, with prawn tartare</dd>
+                        <dt>Second course</dt>
+                        <dd>Catalan-style lobster tail with Canarian wrinkled potatoes and delicate sweet-and-sour notes</dd>
+                        <dt>Dessert</dt>
+                        <dd>Mascarpone cloud with strawberry essence and golden cocoa crumble</dd>
+                    </dl>
+                    <p class="sn-fda-note">Water and a welcome glass of cava included; other drinks charged separately. Grapes and party favours at midnight.<br>On the night of 31 December we serve this menu only. Bookings via WhatsApp only: <a href="https://wa.me/message/NTUARUZTYOZCE1" target="_blank" rel="noopener" style="color: var(--color-black); text-decoration: underline;">+34 609 05 35 56</a>.</p>
+                    <a href="https://wa.me/message/NTUARUZTYOZCE1" target="_blank" rel="noopener" class="btn btn-primary">Book on WhatsApp</a>
+                </div>
+            </div>
+            <script>(function () { if (Date.now() >= Date.UTC(2027, 0, 1)) { var e = document.querySelectorAll('[data-sn-hasta]'); for (var i = 0; i < e.length; i++) e[i].style.display = 'none'; } })();</script>
 
             <div class="content-wrapper" style="text-align: center; margin-bottom: 4rem;">
                 <h2>Menus for Groups and Companies</h2>

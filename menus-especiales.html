@@ -65,6 +65,53 @@
     }
     </script>
 
+    <!-- Menú de Fin de Año 2026: Event (quitar el 01/01/2027) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Menú de Fin de Año en Sal Negra",
+        "description": "Cena de Nochevieja con menú de 5 pases: copa de cava de bienvenida con ostra francesa, trío de entrantes, ñoquis tricolores, cola de langosta y postre. Agua y copa de cava incluidas, uvas y cotillón a medianoche.",
+        "startDate": "2026-12-31T20:00:00+00:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "inLanguage": "es",
+        "image": "https://salnegratenerife.com/images/fin-de-ano-2026-es-880.jpg",
+        "url": "https://salnegratenerife.com/menus-especiales#fin-de-ano",
+        "location": {
+            "@type": "Restaurant",
+            "name": "Sal Negra Tenerife",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Avda. La Habana, Centro Comercial San Telmo, Local 13 b",
+                "addressLocality": "Los Cristianos",
+                "addressRegion": "Santa Cruz de Tenerife",
+                "postalCode": "38650",
+                "addressCountry": "ES"
+            }
+        },
+        "organizer": {"@type": "Restaurant", "name": "Sal Negra Tenerife", "url": "https://salnegratenerife.com"},
+        "offers": {
+            "@type": "Offer",
+            "price": "150",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://salnegratenerife.com/menus-especiales#fin-de-ano"
+        }
+    }
+    </script>
+    <style>
+        .sn-fda { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 2.5rem; align-items: start; margin-bottom: 4rem; padding: 2rem; background: #faf7f2; border: 1px solid var(--color-primary); border-radius: 12px; }
+        .sn-fda-img { display: block; width: 100%; height: auto; border-radius: 8px; cursor: zoom-in; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12); }
+        .sn-fda h2 { color: var(--color-primary); margin-bottom: 0.5rem; }
+        .sn-fda-meta { font-weight: 600; color: var(--color-black); margin-bottom: 1rem; }
+        .sn-fda dl { margin: 0 0 1.5rem; }
+        .sn-fda dt { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; color: var(--color-primary); margin-top: 1rem; }
+        .sn-fda dd { margin: 0.25rem 0 0; color: var(--color-black); font-size: 0.95rem; }
+        .sn-fda-note { font-size: 0.95rem; color: var(--color-gray); margin-bottom: 1.5rem; }
+        @media (max-width: 768px) { .sn-fda { grid-template-columns: 1fr; padding: 1.25rem; gap: 1.5rem; } .sn-fda picture { max-width: 440px; margin: 0 auto; } }
+    </style>
+
     <!-- Restaurant Guru Badge -->
     <link href="https://awards.infcdn.net/2024/r_gold.css" rel="stylesheet"/>
 </head>
@@ -95,6 +142,35 @@ height=0 width=0 style=display:none;visibility:hidden></iframe></noscript>
 
     <section class="content-section">
         <div class="container">
+
+            <!-- Menú de Fin de Año 2026 (quitar el 01/01/2027; se oculta solo a medianoche) -->
+            <div class="sn-fda" id="fin-de-ano" data-sn-hasta="2027-01-01">
+                <picture>
+                    <source type="image/webp" srcset="images/fin-de-ano-2026-es-440.webp 440w, images/fin-de-ano-2026-es-880.webp 880w" sizes="(max-width: 520px) 90vw, 440px">
+                    <img src="images/fin-de-ano-2026-es-880.jpg" alt="Cartel del Menú de Fin de Año de Sal Negra: 31 de diciembre, 150 € por persona, reservas por WhatsApp al +34 609 05 35 56" width="880" height="1100" decoding="async" class="sn-fda-img menu-lightbox-img">
+                </picture>
+                <div>
+                    <h2>Menú de Fin de Año</h2>
+                    <p class="sn-fda-meta">31 de diciembre de 2026 · desde las 20:00 · 150 € por persona</p>
+                    <dl>
+                        <dt>Aperitivo</dt>
+                        <dd>Copa de cava de bienvenida con ostra francesa</dd>
+                        <dt>Trío de entrantes</dt>
+                        <dd>Vieira gratinada con suaves especias y aroma de hierbas</dd>
+                        <dd>Carpaccio de salmón marinado con cítricos</dd>
+                        <dd>Pulpo frito sobre puré de espárragos y crujiente de guanciale</dd>
+                        <dt>Plato principal</dt>
+                        <dd>Ñoquis tricolores sobre bisque de crustáceos, con tartar de gambas</dd>
+                        <dt>Segundo plato</dt>
+                        <dd>Cola de langosta a la catalana, con papas arrugadas y delicados matices agridulces</dd>
+                        <dt>Postre</dt>
+                        <dd>Nube de mascarpone con fresa en su esencia y crumble al cacao dorado</dd>
+                    </dl>
+                    <p class="sn-fda-note">Incluye agua y copa de cava de bienvenida; resto de bebidas aparte. Uvas y cotillón a medianoche.<br>La noche del 31 de diciembre solo servimos este menú. Reservas únicamente por WhatsApp: <a href="https://wa.me/message/NTUARUZTYOZCE1" target="_blank" rel="noopener" style="color: var(--color-black); text-decoration: underline;">+34 609 05 35 56</a>.</p>
+                    <a href="https://wa.me/message/NTUARUZTYOZCE1" target="_blank" rel="noopener" class="btn btn-primary">Reservar por WhatsApp</a>
+                </div>
+            </div>
+            <script>(function () { if (Date.now() >= Date.UTC(2027, 0, 1)) { var e = document.querySelectorAll('[data-sn-hasta]'); for (var i = 0; i < e.length; i++) e[i].style.display = 'none'; } })();</script>
 
             <div class="content-wrapper" style="text-align: center; margin-bottom: 4rem;">
                 <h2>Menús para Grupos y Empresas</h2>
