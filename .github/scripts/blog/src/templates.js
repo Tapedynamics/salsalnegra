@@ -15,8 +15,8 @@ function jsonSafe(obj) {
   return JSON.stringify(obj, null, 2);
 }
 
-// Same booking button as the home hero (Google reserve link).
-const RESERVE_URL = 'https://www.google.com/maps/reserve/v/dine/c/BOlR24NDHmg';
+// Same booking button as the home hero (DISH reservation link).
+const RESERVE_URL = 'https://reserve.dish.co/322002';
 
 // Most relevant commercial page for the closing CTA, picked from the slug.
 const RELATED = {
