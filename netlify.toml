@@ -501,16 +501,28 @@
   status = 301
   force = true
 
-# Auto-generated blog redirect (gofio-canario-que-es)
+# Articoli sul gofio ritirati (richiesta di Alessandro, 14/12/2026): 301 all'indice del blog
+[[redirects]]
+  from = "/blog/gofio-canario-que-es"
+  to = "/blog/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/blog/gofio-canario-que-es.html"
-  to = "/blog/gofio-canario-que-es"
+  to = "/blog/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/blog/canary-gofio-what-is-it"
+  to = "/en/blog/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/en/blog/canary-gofio-what-is-it.html"
-  to = "/en/blog/canary-gofio-what-is-it"
+  to = "/en/blog/"
   status = 301
   force = true
 
