@@ -734,6 +734,19 @@
   status = 301
   force = true
 
+# Auto-generated blog redirect (malvasia-canaria-vino-historia)
+[[redirects]]
+  from = "/blog/malvasia-canaria-vino-historia.html"
+  to = "/blog/malvasia-canaria-vino-historia"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/blog/canary-malvasia-wine-history.html"
+  to = "/en/blog/canary-malvasia-wine-history"
+  status = 301
+  force = true
+
 # 404 fallback
 [[redirects]]
   from = "/*"

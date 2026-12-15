@@ -1081,4 +1081,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/almogrote-gomera-cheese-spread"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/almogrote-gomero-que-es"/>
   </url>
+  <url>
+    <loc>https://salnegratenerife.com/blog/malvasia-canaria-vino-historia</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salnegratenerife.com/blog/malvasia-canaria-vino-historia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/canary-malvasia-wine-history"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/malvasia-canaria-vino-historia"/>
+  </url>
+  <url>
+    <loc>https://salnegratenerife.com/en/blog/canary-malvasia-wine-history</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salnegratenerife.com/blog/malvasia-canaria-vino-historia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salnegratenerife.com/en/blog/canary-malvasia-wine-history"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salnegratenerife.com/blog/malvasia-canaria-vino-historia"/>
+  </url>
 </urlset>
