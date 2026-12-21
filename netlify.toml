@@ -747,6 +747,19 @@
   status = 301
   force = true
 
+# Auto-generated blog redirect (postres-canarios-tradicionales)
+[[redirects]]
+  from = "/blog/postres-canarios-tradicionales.html"
+  to = "/blog/postres-canarios-tradicionales"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/blog/traditional-canary-desserts.html"
+  to = "/en/blog/traditional-canary-desserts"
+  status = 301
+  force = true
+
 # 404 fallback
 [[redirects]]
   from = "/*"
