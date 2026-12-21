@@ -113,6 +113,18 @@
         .sn-fda dd { margin: 0.25rem 0 0; color: var(--color-black); font-size: 0.95rem; }
         .sn-fda-note { font-size: 0.95rem; color: var(--color-gray); margin-bottom: 1.5rem; }
         @media (max-width: 768px) { .sn-fda { grid-template-columns: 1fr; padding: 1.25rem; gap: 1.5rem; } .sn-fda picture { max-width: 440px; margin: 0 auto; } }
+        .sn-nav { scroll-margin-top: 120px; margin-bottom: 4rem; padding: 2rem; background: #faf7f2; border: 1px solid var(--color-primary); border-radius: 12px; }
+        .sn-nav > h2 { color: var(--color-primary); text-align: center; margin-bottom: 0.5rem; }
+        .sn-nav-meta { text-align: center; font-weight: 600; color: var(--color-black); margin-bottom: 0.5rem; }
+        .sn-nav-intro { text-align: center; color: var(--color-gray); max-width: 760px; margin: 0 auto 2.5rem; }
+        .sn-nav .menu-category { margin-bottom: 2.5rem; }
+        .sn-nav .sn-alg { font-size: 0.85rem; margin-top: 0.35rem; }
+        .sn-nav .menu-item-header { flex-wrap: wrap; column-gap: 1rem; }
+        .sn-nav-pan { text-align: center; color: var(--color-black); margin-bottom: 2rem; }
+        .sn-nav-leg-t { color: var(--color-primary); font-size: 1.3rem; margin-bottom: 0.75rem; }
+        .sn-nav-leg { columns: 4 180px; margin: 0 0 1rem; padding-left: 1.75rem; font-size: 0.9rem; color: var(--color-black); }
+        .sn-nav-note { font-size: 0.9rem; color: var(--color-gray); margin: 0; }
+        @media (max-width: 768px) { .sn-nav { padding: 1.25rem; } }
     </style>
 
     <!-- Restaurant Guru Badge -->
@@ -174,6 +186,288 @@ height=0 width=0 style=display:none;visibility:hidden></iframe></noscript>
                 </div>
             </div>
             <script>(function () { if (Date.now() >= Date.UTC(2027, 0, 1)) { var e = document.querySelectorAll('[data-sn-hasta]'); for (var i = 0; i < e.length; i++) e[i].style.display = 'none'; } })();</script>
+
+            <!-- Carta di Natale 2026 (togliere il 07/01/2027; si nasconde da sola) -->
+            <div class="sn-nav" id="carta-navidad" data-sn-navidad>
+                <h2>Carta di Natale</h2>
+                <p class="sn-nav-meta">Dal 24 dicembre 2026 al 6 gennaio 2027</p>
+                <p class="sn-nav-intro">In questi giorni serviamo questa carta al posto di quella abituale; bevande e dolci sono quelli di sempre. La sera del 31 dicembre serviamo solo il Menù di Capodanno.</p>
+                <div class="menu-category">
+                    <h3>Antipasti</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Gambas al ajillo</h4>
+                                <span class="price">16,80€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 2, 13</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Vieira</h4>
+                                <span class="price">7,20€</span>
+                            </div>
+                            <p>Alla griglia o gratinata (1 pezzo)</p>
+                            <p class="sn-alg">Allergeni: 12, 1, 13</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Zamburiñas</h4>
+                                <span class="price">16,80€</span>
+                            </div>
+                            <p>4 pezzi</p>
+                            <p class="sn-alg">Allergeni: 12, 1, 13</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Mejillones</h4>
+                                <span class="price">16,80€</span>
+                            </div>
+                            <p>Marinara, al vino bianco o al vapore</p>
+                            <p class="sn-alg">Allergeni: 12</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Almejas</h4>
+                                <span class="price">22,80€</span>
+                            </div>
+                            <p>Marinara, al vino bianco o al vapore</p>
+                            <p class="sn-alg">Allergeni: 12</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Chopitos fritos</h4>
+                                <span class="price">15,60€</span>
+                            </div>
+                            <p>Con aceto balsamico e rucola</p>
+                            <p class="sn-alg">Allergeni: 12, 1, 13</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Tartar de atún</h4>
+                                <span class="price">24,50€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 4, 10, 5, 1</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Tartar de salmón</h4>
+                                <span class="price">24,50€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 4, 10, 5, 1</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Pasta</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Espaguetis marisco</h4>
+                                <span class="price">22,80€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 1, 12, 2, 13, 4</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Linguine almejas</h4>
+                                <span class="price">25,20€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 1, 12</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Linguine bogavante</h4>
+                                <span class="price">prezzo di mercato</span>
+                            </div>
+                            <p>Min. 2 pers.</p>
+                            <p class="sn-alg">Allergeni: 1, 2</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Pappardelle con salmón y langostinos</h4>
+                                <span class="price">21,00€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 1, 2, 4, 13, 7</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Espaguetis tomate y albahaca</h4>
+                                <span class="price">13,20€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 1</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Paccheri con pulpo</h4>
+                                <span class="price">22,80€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 1, 12, 2, 13</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Risotti, Riso e Paelle</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Arroz marinera</h4>
+                                <span class="price">54,00€</span>
+                            </div>
+                            <p>Per 2 persone · Min. 2 pers. · Brodoso o cremoso</p>
+                            <p class="sn-alg">Allergeni: 12, 2, 4, 13</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Arroz calabacín y gambas</h4>
+                                <span class="price">22,30€ · 42,00€</span>
+                            </div>
+                            <p>Per 1 · Per 2</p>
+                            <p class="sn-alg">Allergeni: 2</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Arroz bogavante</h4>
+                                <span class="price">prezzo di mercato</span>
+                            </div>
+                            <p>Per 2 persone · Min. 2 pers. · Brodoso o cremoso</p>
+                            <p class="sn-alg">Allergeni: 2</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Paella de pescado y mariscos Sal Negra</h4>
+                                <span class="price">54,00€</span>
+                            </div>
+                            <p>Per 2 persone · Min. 2 pers.</p>
+                            <p class="sn-alg">Allergeni: 12, 2, 4, 13</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Pesce e Frutti di mare</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Pescado del día</h4>
+                                <span class="price">prezzo di mercato</span>
+                            </div>
+                            <p>Al forno o alla griglia</p>
+                            <p class="sn-alg">Allergeni: 4</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Cazuela de pescado y marisco</h4>
+                                <span class="price">45,60€</span>
+                            </div>
+                            <p>Per 2 persone</p>
+                            <p class="sn-alg">Allergeni: 4, 12, 13, 2</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Bogavante a la plancha</h4>
+                                <span class="price">prezzo di mercato</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 2</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Pulpo</h4>
+                                <span class="price">28,80€</span>
+                            </div>
+                            <p>Alla griglia, fritto o alla canaria</p>
+                            <p class="sn-alg">Allergeni: 12, 13</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Fritura mixta</h4>
+                                <span class="price">23,40€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 4, 1, 12, 13</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Grigliate</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Parrillada de pescado</h4>
+                                <span class="price">33,00€</span>
+                            </div>
+                            <p>A persona · Min. 2 pers. · Filetti di pesce misti, polpo, calamari e gamberi alla griglia</p>
+                            <p class="sn-alg">Allergeni: 4, 12, 2, 1, 13</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Carni</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Solomillo a la plancha con patatas</h4>
+                                <span class="price">29,50€</span>
+                            </div>
+                            <p>Salsa: pepe, funghi o gorgonzola</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Insalate</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Ensalada mixta</h4>
+                                <span class="price">10,80€</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Ensalada del mar</h4>
+                                <span class="price">21,60€</span>
+                            </div>
+                            <p class="sn-alg">Allergeni: 2, 12, 9, 10, 11, 4</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Contorni</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Papas a elegir</h4>
+                                <span class="price">7,20€</span>
+                            </div>
+                            <p>Fritte, al forno o arrugadas (papas arrugadas)</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Verdura a la plancha</h4>
+                                <span class="price">14,40€</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="sn-nav-pan"><strong>Pane e salse · 3,00&nbsp;€ a persona</strong> | IVA (IGIC) inclusa</p>
+                <h3 class="sn-nav-leg-t">Allergeni</h3>
+                <ol class="sn-nav-leg">
+                    <li>Cereali contenenti glutine</li>
+                    <li>Crostacei</li>
+                    <li>Uova</li>
+                    <li>Pesce</li>
+                    <li>Soia</li>
+                    <li>Arachidi</li>
+                    <li>Latte</li>
+                    <li>Frutta a guscio</li>
+                    <li>Sedano</li>
+                    <li>Senape</li>
+                    <li>Semi di sesamo</li>
+                    <li>Molluschi</li>
+                    <li>Anidride solforosa e solfiti</li>
+                    <li>Lupini</li>
+                </ol>
+                <p class="sn-nav-note">Per gli allergeni, rivolgersi al personale. L'assenza di numeri non significa che il piatto sia privo di allergeni.</p>
+            </div>
+            <script>(function () { if (Date.now() >= Date.UTC(2027, 0, 7, 4)) { var e = document.querySelectorAll('[data-sn-navidad]'); for (var i = 0; i < e.length; i++) e[i].style.display = 'none'; } })();</script>
 
             <div class="content-wrapper" style="text-align: center; margin-bottom: 4rem;">
                 <h2>Menù per gruppi e aziende</h2>
